@@ -1,0 +1,1999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// 1. What is the output for the below code?
+// var a = 1;
+//  	while(a<=10)
+//  {
+//  	console.log(a)
+//  a++
+//     }
+// 2. What is the output for the below code?
+//     var a = 1;
+//  	while(a<10)
+//  {
+//  console.log(a)
+//  a++
+//     }
+// 3. What is the output for the below code?
+// var a = “1”;
+//  while(a<=10)
+//  {
+//  console.log(a)
+//   a++
+//     }
+//   4. What is the output for the below code?
+//  	var a = 1;
+//         while(a<=10);
+//         {
+//             console.log(a);
+//             a--
+//         }
+// 5. What is the output for the below code?
+// var a = "1";
+//         while(a<="10")
+//         {
+//             console.log(a);
+//             a++
+//         }
+// 6. What is the output for the below code?
+//  var a = 1;
+//         while(a<="10")
+//         {
+//             console.log(a);
+//             a++
+//         }
+// 7. What is the output for the below code?
+//       var a = 0;
+// while (++a <= 10) {
+//  	 console.log(a);
+// }
+// 8. What is the output for the below code?
+//  var a = 1;
+// while (a <= 10) {
+//     console.log(a);
+//     a += 1;
+// }
+// 9. What is the output for the below code?
+// var a = 1;
+// while (a <= 10) {    
+//     a++;
+//     console.log(a);
+// }
+// 10. What is the output for the below code?
+// var a = 1;
+// while (a <= 10) {    
+//     a = a+1;
+//     console.log(a);
+// }
+// 11. What is the output for the below code?
+//  var a = 1;
+//         while (a <= 10)
+//         {
+//             console.log(a);
+//            a--
+//         }
+// 12. What is the output for the below code?
+//  var i = 1;
+//  	   while(10>=i){
+//         console.log(i)
+//         i++
+//     }
+// 13. What is the output for the below code?
+//  	var i;
+//     while(i<=10){
+//         console.log(i);
+//         i++
+//     }
+// 14. What is the output for the below code?
+// var i = 1;
+//     while(i = 10){
+//         console.log(i);
+//        i++
+//    	 }
+// 15. What is the output for the below code?
+// var i = 1;
+//  	   while(i == 10){
+//  	    console.log(i);
+//  	   i++
+//  	   }
+// 16. What is the output for the below code?
+//  	 var i = 1;
+//     while(i === 10){
+//      console.log(i);
+//     i++
+//     }
+// 17. What is the output for the below code?
+// var i = 1;
+//     while(i != 10){
+//      console.log(i);
+//     i++
+//     }
+// 18. What is the output for the below code?
+// var i = 1;
+//     while(i !== 10){
+//      console.log(i);
+//     i++
+//     }
+// 19. What is the output for the below code?
+//  	  var i = "hello";
+//     while(i<=10){
+//         console.log(i);
+//         i++
+//     }
+// 20. What is the output for the below code?
+//   	var k = 1;
+//         while(k<=10){
+//             console.log(k);
+//             ++k
+//         }
+// 21. What is the output for the below code?
+//   var b = "1";
+//          while(b<="10"){
+//             console.log(b);
+//             b++
+//          }
+// 22. What is the output for the below code?
+//    var a = 5;
+//             while(a<=10){
+//                 console.log(a);
+//                 a++
+//             }
+// 23.  What is the output for the below code?
+//  	 var a = "5";
+//                while(a<=10){
+//                    console.log(a);
+//                    a++
+//                }
+// 24. What is the output for the below code?
+//   		var a = "5";
+//                while(a<="10"){
+//                    console.log(a);
+//                    a++
+//                }
+// 25. What is the output for the below code?
+//           var a = "5";
+//                while(a<="50"){
+//                    console.log(a);
+//                    a++
+//                }
+// 26.  What is the output for the below code?
+//   		 var a = 5;
+//             while(a<10){
+//                 console.log(a);
+//                 a++
+//             }
+// 27.  What is the output for the below code?
+// var a;
+//         while(a<=10){
+//         console.log(a);
+//          a++;
+//             }
+// 28. What is the output for the below code?
+//   var a = 5 ;
+//         while(a = 10){
+//         console.log(a);
+//          a++;
+//             }
+// 29. What is the output for the below code?
+//   	 var a = 5 ;
+//         while(a == 10){
+//         console.log(a);
+//          a++;
+//             }
+// 30. What is the output for the below code?
+//  	 var a = 5 ;
+//         while(a === 10){
+//         console.log(a);
+//          a++;
+//             }
+// 31. What is the output for the below code?
+//   var a = 5 ;
+//         while(a != 10){
+//         console.log(a);
+//          a++;
+//             }
+// 32. What is the output for the below code?
+//  var a = 5 ;
+//         while(a !== 10){
+//         console.log(a);
+//          a++;
+//             }
+// 33. What is the output for the below code?
+//  var a = 5 ;
+//         while(++a <= 10){
+//         console.log(a);        
+//             }
+// 34. What is the output for the below code?
+//  	  var a = 5 ;
+//         while(a <= 10){
+//         console.log(a);
+//          a +=1;
+//             }
+// 35. What is the output for the below code?
+//   var a = 5 ;
+//         while(a <= 10){
+//         console.log(a);
+//          ++a;
+//             }
+// 36. What is the output for the below code?
+//    var a = 5 ;
+//         while(10 >= a){
+//         console.log(a);
+//          a++;
+//             }
+// 37. What is the output for the below code?
+//  var a = "hi" ;
+//         while(a <= 10){
+//         console.log(a);
+//          a++;
+//             }
+// 38. What is the output for the below code?
+//   var a = 5 ;
+//         while(a <= 10){
+//         console.log("Bike");
+//          a++;
+//             }
+// 39. What is the output for the below code?
+//  	var a = 5 ;
+//             while(a <= 10){
+//             console.log("Bike");
+//              a = a+1;
+//                 }
+// 40. What is the output for the below code?
+//  		 var a = 5;
+//             while(a<=10);
+//             {console.log(a);
+//             a++;
+//             }
+// 41. What is the output for the below code?
+//    	var a = -10;
+//         while(a<=10){
+//             console.log(a);
+//             a++
+//         }
+// 42. What is the output for the below code?
+//    		var a = -10;
+//         while(a < 10){
+//             console.log(a);
+//             a++
+//         }
+// 43. What is the output for the below code?
+//    	 var a = "-10";
+//         while(a<=10){
+//             console.log(a);
+//             a++
+//         }
+// 44. What is the output for the below code?
+//    var a = -10;
+//         while(a<="10"){
+//             console.log(a);
+//             a++
+//         }
+// 45. What is the output for the below code?
+// var a = -10;
+//         while(a<=10);
+//         {
+//             console.log(a);
+//             a++
+//         }
+// 46. What is the output for the below code?
+//  var a = -10;
+//         while(a<=10){
+//             console.log("abc");
+//             a++
+//         }
+// 47. What is the output for the below code?
+//  var a = -10;
+//         while(a = 10){
+//             console.log(a);
+//             a++
+//         }
+// 48. What is the output for the below code?
+//  var a = -10;
+//         while(a == 10){
+//             console.log(a);
+//             a++
+//         }
+// 49. What is the output for the below code?
+//  var a = -10;
+//         while(a === 10){
+//             console.log(a);
+//             a++
+//         }
+// 50. What is the output for the below code?
+//   var a = -10;
+//         while(a != 10){
+//             console.log(a);
+//             a++
+//         }
+// 51. What is the output for the below code?
+//       var a = -10;
+//         while(a !== 10){
+//             console.log(a);
+//             a++
+//         }
+// 52. What is the output for the below code?
+//    	var a = -10;
+//         while(a<=10){
+//             console.log(a);
+//             ++a
+//         }
+// 53. What is the output for the below code?
+//         var a = -10;
+//         while(a<=10){
+//             console.log(a);
+//             a = a+1;
+//         }
+// 54. What is the output for the below code?
+//         var a = -10;
+//         while(a<=10){
+//             console.log(a);
+//             a +=1;
+//         }
+// 55.  What is the output for the below code?
+//  var a = -10;
+//         while(++a <= 10){
+//             console.log(a);
+            
+//         }
+// 56. What is the output for the below code?
+//  var a = 10;
+//         while(a <= -10){
+//             console.log(a);  
+//             a++          
+//         }
+// 57. What is the output for the below code?
+//  		var a = -45;
+//             while(a<=-25){
+//                 console.log(a);
+//                 a++;
+//             }
+// 58. What is the output for the below code?
+//     var a = -45;
+//                 while(a<-24){
+//                         console.log(a);
+//                         a++;
+//                     }
+// 59.What is the output for the below code?
+//      var a = -45;
+//                     while(a<=-25);
+//                 {
+//                         console.log(a);
+//                         a++;
+//                     }
+// 60.What is the output for the below code?
+//  var a = -45;
+//                     while(a = -25){
+//                         console.log(a);
+//                         a++;
+//                     }
+// 61.What is the output for the below code?
+//             var a = -45;
+//                     while(a === -25){
+//                         console.log(a);
+//                         a++;
+//                     }
+// 62.What is the output for the below code?
+//  		var a = -45;
+//                     while(a != -25){
+//                         console.log(a);
+//                         a++;
+//                     }
+
+
+
+
+// 63.What is the output for the below code?
+//        		var a = -45;
+//                     while(a !== -25){
+//                         console.log(a);
+//                         a++;
+//                     }
+// 64.What is the output for the below code?
+//  		   var a = -45;
+//                     while(a >= -25){
+//                     console.log(a);
+//                         a++
+//                     }
+// 65.What is the output for the below code?
+//             var a = -45;
+//                     while(a > -25){
+//                     console.log(a);
+//                         a++
+//                     }
+
+// 65.What is the output for the below code?
+//              var a = -45;
+//                     while(a<=-25){
+//                         console.log(a);
+//                         a += 1;
+//                     }
+// 66.What is the output for the below code?
+//           var a = -45;
+//                     while(a<=-25){
+//                         console.log(a);
+//                         a = a+1;
+//                     }
+// 67.What is the output for the below code?
+//           var a = -45;
+//                     while(a<=-25){
+//                         console.log(a);
+//                         ++a;
+//                     }
+// 68.What is the output for the below code?
+//            var a = "-45";
+//                     while(a<=-25){
+//                         console.log("Great");
+//                         a++
+//                     }
+// 69.What is the output for the below code?
+//                  var a = -45;
+//                     while(a <= "-25"){
+//                         console.log(a);
+//                         a++;
+//                     }
+// 70. What is the output for the below code?
+//           var a = "-45";
+//                     while(a <= "-25"){
+//                         console.log(a);
+//                         a++;
+//                     }
+// 71. What is the output for the below code?
+//                  var a = -45;
+//                     while(++a <= -25){
+//                         console.log(a);
+//                         }
+// 72. What is the output for the below code?
+//  		var a = -25;
+//                     while(-45 <= a){
+//                         console.log(a);
+//                         a--;
+//                     }
+// 73. What is the output for the below code?
+//              var i = -45;
+//                     while(-25 >= i){
+//                         console.log(i);
+//                         i++;
+//                     }
+// 74. What is the output for the below code?
+//             var i = -45;
+//                     while(-25 >= i){
+//                         console.log(i);
+//                         i--;
+//                     }  
+// 75. What is the output for the below code?
+// var a = 35;
+//         while(a <= 45){
+//          console.log(a);
+//            a++;
+//         }
+// 76. What is the output for the below code?
+//         var a = 35;
+//         while(a < 45){
+//          console.log(a);
+//            a++;
+//         }
+// 77. What is the output for the below code?
+//         var a = 35;
+//         while(a < 46){
+//          console.log(a);
+//            a++;
+//         }
+// 78. What is the output for the below code?
+//         var a = "35";
+//         while(a <= 45){
+//          console.log(a);
+//            a++;
+//         }
+// 79. What is the output for the below code?
+//         var a = 35;
+//         while(a <= "45"){
+//          console.log(a);
+//            a++;
+//         }
+// 80. What is the output for the below code?       
+//  	  var a = 35;
+//         while(a <= 45){
+//          console.log("Edupoly");
+//            a++;
+//         }
+// 81. What is the output for the below code?
+//         var a = 35;
+//         while(a <= 45);
+//         {
+//          console.log(a);
+//            a++;
+//         }
+// 82. What is the output for the below code?
+//         var a;
+//         while(a <= 45){
+//          console.log(a);
+//            a++;
+//         }
+// 83. What is the output for the below code?
+//         var a = "";
+//         while(a<=45){
+//          console.log(a);
+//            a++;
+//         }
+//  84.What is the output for the below code?
+//         var a = 35;
+//         while(a = 45){
+//          console.log(a);
+//            a++;
+//         }
+// 85. What is the output for the below code?
+//         var a = 35;
+//         while(a == 45){
+//          console.log(a);
+//            a++;
+//         }
+//  86.What is the output for the below code?
+//         var a = 35;
+//         while(a === 45){
+//          console.log(a);
+//            a++;
+//         }
+// 87. What is the output for the below code?
+//         var a = 35;
+//         while(a != 45){
+//          console.log(a);
+//            a++;
+//         }
+// 88. What is the output for the below code?
+//         var a = 35;
+//         while(a !== 45){
+//          console.log(a);
+//            a++;
+//         }
+// 89. What is the output for the below code?
+//         var a = 35;
+//         while(++a <= 45){
+//          console.log(a);        
+//         }
+// 90. What is the output for the below code?
+//         var a = 35;
+//         while(a <= 45){
+//          console.log(a);
+//            ++a;
+//         }
+//  91.What is the output for the below code?
+//         var a = 35;
+//         while(a <= 45){
+//          console.log(a);
+//            a += 1;
+//         }
+//  92.What is the output for the below code?
+//         var a = 35;
+//         while(a <= 45){
+//          console.log(a);
+//            a = a+1;
+//         }
+//  93.What is the output for the below code?
+//         var a = 35;
+//         while(a >= 45){
+//          console.log(a);
+//            a++;
+//         }
+// 94. What is the output for the below code?
+//         var a = 35;
+//         while(a > 46){
+//          console.log(a);
+//            a++;
+//         }
+// 95. What is the output for the below code?
+//         var a = 35;
+//         while(a <= 45){
+//          console.log(a);
+//            a--;
+//         }
+// 96. What is the output for the below code?
+//         var a = 35;
+//         while(45 >= a){
+//          console.log(a);
+//            a++;
+//         }
+// 97. What is the output for the below code?
+//         var a = 35;
+//         while(45 >= a){
+//          console.log(a);
+//            a--;
+//         }
+// 98. What is the output for the below code?
+// var a = 21;
+//         while(a <= 57){
+//           console.log(a);
+//           a++;
+//         } 
+// 99. What is the output for the below code?  
+//         var a = 21;
+//         while(a < 57){
+//           console.log(a);
+//           a++;
+//         }  
+// 100. What is the output for the below code? 
+//         var a = 21;
+//         while(a < 58){
+//           console.log(a);
+//           a++;
+//         } 
+// 101. What is the output for the below code?  
+//         var a = 21;
+//         while(a >= 57){
+//           console.log(a);
+//           a++;
+//         }
+// 102. What is the output for the below code?
+//         var a = 21;
+//         while(a > 57){
+//           console.log(a);
+//           a++;
+//         }   
+// 103. What is the output for the below code?
+//         var a;
+//         while(a <= 57){
+//           console.log(a);
+//           a++;
+//         }   
+// 104. What is the output for the below code?
+//         var a = 21;
+//         while(a <= 57);
+//         {
+//           console.log(a);
+//           a++;
+//         }  
+// 105. What is the output for the below code? 
+//         var a = "21";
+//         while(a <= 57){
+//           console.log(a);
+//           a++;
+//         }   
+// 106. What is the output for the below code?
+//         var a = 21;
+//         while(a <= "57"){
+//           console.log("car");
+//           a++;
+//         }   
+// 107. What is the output for the below code?
+//         var a = 21;
+//         while(a = 57){
+//           console.log(a);
+//           a++;
+//         } 
+// 108. What is the output for the below code?  
+//         var a = 21;
+//         while(a == 57){
+//           console.log(a);
+//           a++;
+//         }   
+// 109. What is the output for the below code?
+//         var a = 21;
+//         while(a === 57){
+//           console.log(a);
+//           a++;
+//         }  
+// 110. What is the output for the below code? 
+//         var a = 21;
+//         while(a != 57){
+//           console.log(a);
+//           a++;
+//         }   
+// 111. What is the output for the below code?
+//         var a = 21;
+//         while(a !== 57){
+//           console.log(a);
+//           a++;
+//         }  
+// 112. What is the output for the below code?
+//         var a = 21;
+//         while(a <= 57){
+//           console.log(a);
+//           ++a;
+//         }  
+// 113. What is the output for the below code? 
+//         var a = 21;
+//         while(++a <= 57){
+//           console.log(a);   
+//         }  
+// 114. What is the output for the below code? 
+//         var a = 21;
+//         while(a <= 57){
+//           console.log(a);
+//           a += 1;
+//         }   
+// 115. What is the output for the below code?
+//         var a = 21;
+//         while(a <= 57){
+//           console.log(a);
+//           a = a+1;
+//         }  
+// 116. What is the output for the below code?
+        
+//         var a = 57;
+//         while(21 >= a){
+//           console.log(a);
+//           a--;
+//         }   
+// 117. What is the output for the below code?
+//         var a = 21;
+//         while(57 >= a){
+//           console.log(a);
+//           a++;
+//         }   
+// 118. What is the output for the below code?
+//         var a = 21;
+//         while(57 >= a){
+//           console.log(a);
+//           a--;
+//         }   
+// 119. What is the output for the below code?
+//         var a = "";
+//         while(a <= 57){
+//           console.log(a);
+//           a++;
+//         }
+// 120. What is the output for the below code?
+//           var a = 10;
+//         while(a >= 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 121. What is the output for the below code?
+//         var a = 10;
+//         while(a > 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 122. What is the output for the below code?
+//         var a = 10;
+//         while(a <= 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 123. What is the output for the below code?
+//         var a = 10;
+//         while(a > 0){
+//          console.log(a);
+//          a--;
+//         } 
+// 124. What is the output for the below code?
+//         var a = 10;
+//         while(a = 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 125. What is the output for the below code?
+//         var a = 10;
+//         while(a == 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 126. What is the output for the below code?
+//         var a = 10;
+//         while(a === 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 127. What is the output for the below code?
+//         var a = 10;
+//         while(a != 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 128. What is the output for the below code?
+//         var a = 10;
+//         while(a !== 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 129. What is the output for the below code?
+//         var a;
+//         while(a >= 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 130. What is the output for the below code?
+//         var a = 10;
+//         while(a >= 1);
+//         {
+//          console.log(a);
+//          a--;
+//         } 
+// 131. What is the output for the below code?
+//         var a = "10";
+//         while(a >= 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 132. What is the output for the below code?
+//         var a = 10;
+//         while(a >= "1"){
+//          console.log(a);
+//          a--;
+//         } 
+
+
+
+
+// 133. What is the output for the below code?
+//         var a = "";
+//         while(a >= 1){
+//          console.log(a);
+//          a--;
+//         } 
+// 134. What is the output for the below code?
+//         var a = 10;
+//         while(a >= 1){
+//          console.log(a);
+//          a -= 1;
+//         } 
+// 135. What is the output for the below code?
+//         var a = 10;
+//         while(a >= 1){
+//          console.log(a);
+//          --a;
+//         } 
+// 136. What is the output for the below code?
+//         var a = 10;
+//         while(a >= 1){
+//          console.log("Bike");
+//          a--;
+//         } 
+// 137. What is the output for the below code?
+//         var a = 10;
+//         while(--a >= 1){
+//          console.log(a);
+//         } 
+// 138. What is the output for the below code?
+//         var a = 10;
+//         while(1 >= a){
+//          console.log(a);
+//          a++;
+//         } 
+// 139. What is the output for the below code?
+//         var a = 10;
+//         while(1 >= a){
+//          console.log(a);
+//          a--;
+//         } 
+// 140. What is the output for the below code?        
+//         var a = 10;
+//         while(1 > a){
+//          console.log(a);
+//          a--;
+//         } 
+// 141. What is the output for the below code?    
+//         var a = 10;
+//         while(0 > a){
+//          console.log(a);
+//          a--;
+//         }
+// 142. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 143. What is the output for the below code?        
+//         var i = 25;
+//         while(i > 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 144. What is the output for the below code?
+//         var i = 25;
+//         while(i > 0){
+//          console.log(i);
+//          i--;
+//         } 
+// 145. What is the output for the below code?
+//         var i = 25;
+//         while(i <= 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 146. What is the output for the below code?
+//         var i = 25;
+//         while(i < 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 147. What is the output for the below code?
+//         var i = 25;
+//         while(i = 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 148. What is the output for the below code?
+//         var i = "25";
+//         while(i >= 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 149. What is the output for the below code?
+//         var i = 25;
+//         while(i >= "1"){
+//          console.log(i);
+//          i--;
+//         } 
+// 150. What is the output for the below code?
+//         var i = 25;
+//         while(i == 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 151. What is the output for the below code?
+//         var i = 25;
+//         while(i === 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 152. What is the output for the below code?
+//         var i = 25;
+//         while(i != 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 153. What is the output for the below code?
+//         var i = 25;
+//         while(i !== 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 154. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 155. What is the output for the below code?
+//         var i;
+//         while(i >= 1){
+//          console.log(i);
+//          i--;
+//         } 
+// 156. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1);
+//         {
+//          console.log(i);
+//          i--;
+//         } 
+// 157. What is the output for the below code?
+//         var i = 25;
+//         while(--i >= 1){
+//          console.log(i);        
+//         } 
+// 158. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1){
+//          console.log(i);
+//          i -= 1;
+//         } 
+// 159. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1){
+//          console.log(i);
+//          i = i-1;
+//         } 
+// 160. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1){
+//          console.log("HelloWorld");
+//          i--;
+//         } 
+// 161. What is the output for the below code?
+//         var i = 25;
+//         while(i >= 1){
+//          console.log(i);
+//          --i;
+//         } 
+// 162. What is the output for the below code?
+//         var i = 25;
+//         while(1 <= a){
+//          console.log(i);
+//          i++;
+//         } 
+// 163. What is the output for the below code?
+//         var i = 25;
+//         while(1 <= a){
+//          console.log("Good");
+//          i++;
+//         } 
+// 164. What is the output for the below code?
+//         var i = 25;
+//         while(1 <= a){
+//          console.log(i);
+//          i--;
+//         }
+// 165. What is the output for the below code?
+//      var k = 38;
+//         while(k >= 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 166. What is the output for the below code?
+//         var k = 38;
+//         while(k > 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 167. What is the output for the below code?
+//         var k = 38;
+//         while(k > 24){
+//           console.log(k);
+//           k--;
+//         } 
+// 168. What is the output for the below code?
+//         var k = 38;
+//         while(k >= 25){
+//           console.log("string");
+//           k--;
+//         } 
+
+// 169. What is the output for the below code?
+//         var k = "38";
+//         while(k >= 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 170. What is the output for the below code?
+//         var k = 38;
+//         while(k >= "25"){
+//           console.log(k);
+//           k--;
+//         } 
+// 171. What is the output for the below code?
+//         var k;
+//         while(k >= 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 172. What is the output for the below code?
+//         var k = 38;
+//         while(k >= 25);
+//         {
+//           console.log(k);
+//           k--;
+//         } 
+// 173. What is the output for the below code?
+//         var k = "";
+//         while(k >= 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 174. What is the output for the below code?
+//         var k = 38;
+//         while(k = 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 175. What is the output for the below code?
+//         var k = 38;
+//         while(k == 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 176. What is the output for the below code?
+//         var k = 38;
+//         while(k === 25){
+//           console.log(k);
+//           k--;
+//         } 
+//  177.What is the output for the below code?
+//         var k = 38;
+//         while(k != 25){
+//           console.log(k);
+//           k--;
+//         } 
+//  178.What is the output for the below code?
+//         var k = 38;
+//         while(k !== 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 179. What is the output for the below code?
+//         var k = 38;
+//         while(k <= 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 180. What is the output for the below code?
+//         var k = 38;
+//         while(k < 25){
+//           console.log(k);
+//           k--;
+//         } 
+// 181. What is the output for the below code?
+//         var k = 38;
+//         while(k >= 25){
+//           console.log(k);
+//           k++;
+//         } 
+// 182. What is the output for the below code?
+//         var k = 38;
+//         while(k >= 25){
+//           console.log(k);
+//           --k;
+//         } 
+// 183. What is the output for the below code?
+//         var k = 38;
+//         while(k >= 25){
+//           console.log(k);
+//           k = k+1;
+//         } 
+// 184. What is the output for the below code?
+//         var k = 38;
+//         while(--k >= 25){
+//           console.log(k);    
+//         } 
+// 185. What is the output for the below code?
+//         var k = 38;
+//         while(25 <= k){
+//           console.log(k);
+//           k++;
+//         }
+// 186. What is the output for the below code?
+//         var k = 38;
+//         while(25 <= k){
+//           console.log(k);
+//           k--;
+//         }
+// 187. What is the output for the below code?
+//         var k = 38;
+//         while(24 < k){
+//           console.log(k);
+//           k--;
+//         } 
+// 188. What is the output for the below code?
+//         var k = 38;
+//         while(25 <= k){
+//           console.log("Laptop");
+//           k--;
+//         } 
+// 189. What is the output for the below code?
+// var x = 10;
+//         while(x >= -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 190. What is the output for the below code?
+//         var x = 10;
+//         while(x > -11){
+//           console.log(x);
+//           x--;
+//         } 
+// 191. What is the output for the below code?
+//         var x = 10;
+//         while(x <= -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 192. What is the output for the below code?
+//         var x = 10;
+//         while(x < -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 193. What is the output for the below code?
+//         var x = "10";
+//         while(x >= -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 194. What is the output for the below code?
+//         var x = 10;
+//         while(x >= "-10"){
+//           console.log(x);
+//           x--;
+//         } 
+// 195. What is the output for the below code?
+//         var x;
+//         while(x >= -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 196. What is the output for the below code?
+//         var x = 10;
+//         while(x >= -10);
+//         {
+//           console.log(x);
+//           x--;
+//         } 
+// 197. What is the output for the below code?
+//         var x = "";
+//         while(x >= -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 198. What is the output for the below code?
+//         var x = 10;
+//         while(x = -10){
+//           console.log(x);
+//           x--;
+//   } 
+// 199. What is the output for the below code?
+//         var x = 10;
+//         while(x == -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 200. What is the output for the below code?
+//         var x = 10;
+//         while(x === -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 201. What is the output for the below code?
+//         var x = 10;
+//         while(x != -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 202. What is the output for the below code?
+//         var x = 10;
+//         while(x !== -10){
+//           console.log(x);
+//           x--;
+//         } 
+// 203. What is the output for the below code?
+//         var x = 10;
+//         while(x >= -10){
+//           console.log(x);
+//           --x;
+//         } 
+// 204. What is the output for the below code?
+//         var x = 10;
+//         while(--x >= -10){
+//           console.log(x);       
+//         } 
+// 205. What is the output for the below code?
+//         var x = 10;
+//         while(x >= -10){
+//           console.log(x);
+//           x = x-1;
+//         } 
+// 206. What is the output for the below code?
+//         var x = 10;
+//         while(x >= -10){
+//           console.log(x);
+//           x -= 1;
+//         } 
+// 207. What is the output for the below code?
+//         var x = 10;
+//         while(x >= -10){
+//           console.log("Hii");
+//           x--;
+//         } 
+// 208. What is the output for the below code?
+//         var x = 10;
+//         while(x >= -10){
+//           console.log(x);
+//           x++;
+//         }
+//  209.What is the output for the below code?        
+
+//         var x = 10;
+//         while(-10 <= x){
+//           console.log(x);
+//           x--;
+//         }
+// 210. What is the output for the below code? 
+//         var x = 10;
+//         while(-10 <= x){
+//           console.log(x);
+//           x;
+//         } 
+// 211. What is the output for the below code?
+//         var x = 10;
+//         while(-10 <= x){
+//           console.log(x);
+//           x++;
+//         }
+// 212. What is the output for the below code?
+// var z = -2;
+//         while(z >= -18){
+//           console.log(z);
+//           z--;
+//         }
+// 213. What is the output for the below code?        
+//         var z = -2;
+//         while(z > -19){
+//           console.log(z);
+//           z--;
+//         }
+// 214. What is the output for the below code?        
+//         var z = "-2";
+//         while(z >= -18){
+//           console.log(z);
+//           z++;
+//         }
+// 215. What is the output for the below code?        
+//         var z = -2;
+//         while(z >= "-18"){
+//           console.log(z);
+//           z--;
+//         }
+// 216. What is the output for the below code?      
+//         var z = -2;
+//         while(z >= -18);
+//         {
+//           console.log(z);
+//           z--;
+//         }
+// 217. What is the output for the below code?        
+//         var z;
+//         while(z >= -18){
+//           console.log(z);
+//           z--;
+//         }
+// 218. What is the output for the below code?        
+//         var z = "";
+//         while(z >= -18){
+//           console.log(z);
+//           z--;
+//         }
+// 219. What is the output for the below code?        
+//         var z = -2;
+//         while(z = -18){
+//           console.log(z);
+//           z--;
+//         }
+// 220. What is the output for the below code?        
+//         var z = -2;
+//         while(z == -18){
+//           console.log(z);
+//           z--;
+//         }
+// 221.   What is the output for the below code?      
+//         var z = -2;
+//         while(z === -18){
+//           console.log(z);
+//           z--;
+//         }
+// 222.     What is the output for the below code?    
+//         var z = -2;
+//         while(z != -18){
+//           console.log(z);
+//           z--;
+//         }
+// 223. What is the output for the below code?      
+//         var z = -2;
+//         while(z !== -18){
+//           console.log(z);
+//           z--;
+//         }
+// 224. What is the output for the below code?        
+//         var z = -2;
+//         while(z >= -18){
+//           console.log("BMW");
+//           z--;
+//         }
+//  225.What is the output for the below code?        
+//         var z = "Hello";
+//         while(z >= -18){
+//           console.log(z);
+//           z--;
+//         }
+// 226. What is the output for the below code?        
+//         var z = -2;
+//         while(--z >= -18){
+//           console.log(z);       
+//         }
+// 227. What is the output for the below code?        
+//         var z = -2;
+//         while(z >= -18){
+//           console.log(z);
+//           z -= 1;
+//         }
+// 228. What is the output for the below code?        
+//         var z = -2;
+//         while(z >= -18){
+//           console.log(z);
+//           z = z+1;
+//         }
+// 229. What is the output for the below code?        
+//         var z = -2;
+//         while(z >= -18){
+//           console.log(z);
+//           --z;
+//         }
+// 230. What is the output for the below code?        
+//          var z = -2;
+//         while(-18 <= z){
+//           console.log(z);
+//           z--;
+//         }
+//  231.What is the output for the below code?        
+//          var z = -2;
+//         while(-19 < z){
+//           console.log(z);
+//           z--;
+//         }
+// 232. What is the output for the below code?
+//          var z = -2;
+//         while(-18 <= z){
+//           console.log(z);
+//           z++;
+//         }
+// 233. What is the output for the below code?
+// var m = 1;
+//         while(m <= 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 234. What is the output for the below code?
+//         var m = 1;
+//         while(m < 11){
+//          console.log(m*4);
+//          m++;
+//         }
+// 235. What is the output for the below code?
+//         var m;
+//         while(m <= 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 236. What is the output for the below code?
+//         var m = 1;
+//         while(m <= 10);
+//         {
+//          console.log(m*4);
+//          m++;
+//         }
+// 237. What is the output for the below code?
+//         var m = "1";
+//         while(m <= 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 238. What is the output for the below code?
+//         var m = 1;
+//         while(m <= "10"){
+//          console.log(m*4);
+//          m++;
+//         }
+// 239. What is the output for the below code?
+//         var m = 1;
+//         while(m <= 10){
+//          console.log("m*4");
+//          m++;
+//         }
+
+
+
+
+// 240. What is the output for the below code?
+//         var m = "Good";
+//         while(m <= 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 241. What is the output for the below code?
+//         var m = 1;
+//         while(m = 10){
+//          console.log(m*4);
+//          m++;
+//         }
+//  242.What is the output for the below code?
+//         var m = 1;
+//         while(m == 10){
+//          console.log(m*4);
+//          m++;
+//         }
+//  243.What is the output for the below code?
+//         var m = 1;
+//         while(m === 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 245. What is the output for the below code?
+//         var m = 1;
+//         while(m != 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 246. What is the output for the below code?
+//         var m = 1;
+//         while(m !== 10){
+//          console.log(m*4);
+//          m++;
+//         }
+// 247. What is the output for the below code?
+//         var m = 1;
+//         while(m <= 10){
+//          console.log(m*4);
+//          m;
+//         }
+// 248. What is the output for the below code?      
+//   var m = 1;
+//         while(m <= 10){
+//          console.log(m*4);
+//          ++m;
+//         }
+// 249. What is the output for the below code?
+//         var m = 1;
+//         while(m <= 10){
+//          console.log(m*4);
+//          m= m+1;
+//         }
+// 250. What is the output for the below code?
+//         var m = 1;
+//         while(++m <= 10){
+//          console.log(m*4);        
+//         }
+// 251. What is the output for the below code?
+//         var m = 1;
+//         while(m <= 10){
+//          console.log(m*4);
+//          m += 1;
+//         }
+// 252. What is the output for the below code?
+//         var m = 1;
+//         while(m <= 10){
+//          console.log(m*4);
+//          m--;
+//         }
+// 253. What is the output for the below code?
+//         var m = 1;
+//         while(10 >= m){
+//          console.log(m*4);
+//          m++;
+//         }
+// 254. What is the output for the below code?
+//         var m = 1;
+//         while(11 > m){
+//          console.log(m*4);
+//          m++;
+//         }
+// 255. What is the output for the below code?
+//  var a = 1;
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+//  256.What is the output for the below code?
+//         var a = 1;
+//         while(a < 11){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 257. What is the output for the below code?
+//         var a = 1;
+//         while(a < 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 258. What is the output for the below code?
+//         var a = 1;
+//         while(a >= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 259. What is the output for the below code?
+//         var a = 1;
+//         while(a > 11){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 260. What is the output for the below code?
+//         var a = 1;
+//         while(a = 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 261. What is the output for the below code?      
+//   var a = 1;
+//         while(a == 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+//  262.What is the output for the below code?
+//         var a = 1;
+//         while(a === 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 263. What is the output for the below code?
+//         var a = 1;
+//         while(a != 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 264. What is the output for the below code?
+//         var a = 1;
+//         while(a !== 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 265. What is the output for the below code?
+//         var a;
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 266. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10);
+//         {
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 267. What is the output for the below code?
+//         var a = "1";
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 268. What is the output for the below code?
+//         var a = 1;
+//         while(a <= "10"){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+//  269.What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a;
+//         }
+// 270. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a--;
+//         }
+// 271. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          ++a;
+//         }
+//  272.What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a = a+1;
+//         }
+//  273.What is the output for the below code?
+//         var a = 1;
+//         while(++a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//           }
+// 274. What is the output for the below code?
+//         var a = "Mobile";
+//         while(a <= 10){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 275. What is the output for the below code?
+//         var a = 1;
+//         while(10 >= a){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+// 276. What is the output for the below code?
+//         var a = 1;
+//         while(11 > a){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a++;
+//         }
+
+// 277. What is the output for the below code?
+//         var a = 1;
+//         while(10 >= a){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          ++a;
+//         }
+// 278. What is the output for the below code?
+//         var a = 1;
+//         while(10 >= a){
+//          console.log("6" + "x" + a + "=" + a*6);
+//          a--;
+//         }
+// 279. What is the output for the below code?
+//     var a = 1;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+//  280.What is the output for the below code?
+//             var a = 1;
+//             while(a < 11){
+//               console.log(a**2);
+//               a++;
+//             }
+// 281. What is the output for the below code?
+//             var a = 1;
+//             while(a >= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 282. What is the output for the below code?
+//             var a = 1;
+//             while(a > 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 283. What is the output for the below code?
+//             var a = "1";
+//             while(a <= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+//  283.What is the output for the below code?
+//             var a = 1;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 285. What is the output for the below code?
+//             var a;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 286. What is the output for the below code?
+//              var a = "";
+//             while(a <= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 287. What is the output for the below code?        
+//     var a = 1;
+//             while(a <= 10);
+//             {
+//               console.log(a**2);
+//               a++;
+//             }
+// 288. What is the output for the below code?
+//             var a = "Edupoly";
+//             while(a <= 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 289. What is the output for the below code?
+//             var a = 1;
+//             while(a <= 10){
+//               console.log("a**2");
+//               a++;
+//             }
+//  290.What is the output for the below code?
+//             var a = 1;
+//             while(a = 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 291. What is the output for the below code?
+//             var a = 1;
+//             while(a != 10){
+//               console.log(a**2);
+//               a++;
+//             }
+//  292.What is the output for the below code?
+//             var a = 1;
+//             while(a == 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 293. What is the output for the below code?
+//             var a = 1;
+//             while(a !== 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 294. What is the output for the below code?
+//             var a = 1;
+//             while(a === 10){
+//               console.log(a**2);
+//               a++;
+//             }
+// 295. What is the output for the below code?
+//             var a = 1;
+//             while(++a <= 10){
+//               console.log(a**2);
+//             }
+// 296. What is the output for the below code?
+//             var a = 1;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a += 1;
+//             }
+// 297. What is the output for the below code?
+//             var a = 1;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a = a+1;
+//             }
+// 298. What is the output for the below code?
+//             var a = 1;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a;
+//             }
+// 299. What is the output for the below code?
+//             var a = 1;
+//             while(a <= 10){
+//               console.log(a**2);
+//               a--;
+//             }
+// 300. What is the output for the below code?
+//             var a = 1;
+//             while(10 >= a){
+//               console.log(a**2);
+//               a++;
+//             }
+// 301. What is the output for the below code?
+//             var a = 1;
+//             while(11 > a){
+//               console.log(a**2);
+//               a++;
+//             }
+// 302. What is the output for the below code?
+//  var a = 1;
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 303. What is the output for the below code?
+//         var a = 1;
+//         while(a < 11) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 304. What is the output for the below code?
+//         var a = 1;
+//         while(a < 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 305. What is the output for the below code?
+//         var a = 1;
+//         while(a > 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 306. What is the output for the below code?
+//         var a = 1;
+//         while(a >= 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 307. What is the output for the below code?
+//         var a = "1";
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 308. What is the output for the below code?
+//         var a = 1;
+//         while(a <= "10") {
+//           console.log(a**3);
+//           a++;
+//         }
+// 309. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10) {
+//           console.log("a**3");
+//           a++;
+//         }
+// 310. What is the output for the below code?
+//         var a;
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 311. What is the output for the below code?
+//         var a = "";
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+
+
+
+
+
+
+// 312. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10);
+//         {
+//           console.log(a**3);
+//           a++;
+//         }
+
+// 313. What is the output for the below code?
+//         var a = 1;
+//         while(a = 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+//  314.What is the output for the below code?
+//         var a = 1;
+//         while(a != 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 315. What is the output for the below code?
+//         var a = 1;
+//         while(a !== 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 316. What is the output for the below code?
+//         var a = 1;
+//         while(a == 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 317. What is the output for the below code?
+//         var a = 1;
+//         while(a === 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 318. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a--;
+//         }
+// 319. What is the output for the below code?
+//         var a = 1;
+//         while(++a <= 10) {
+//           console.log(a**3);   
+//         }
+// 320. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10) {
+//           console.log(a**3);
+//           ++a;
+//         }
+// 321. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a += 1;
+//         }
+// 322. What is the output for the below code?
+//         var a = 1;
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a = a+1;
+//         }
+// 325. What is the output for the below code?
+//         var a = "Bottle";
+//         while(a <= 10) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 326. What is the output for the below code?
+//         var a = 1;
+//         while(10 >= a) {
+//           console.log(a**3);
+//           a++;
+//         }
+// 327. What is the output for the below code?
+//         var a = 1;
+//         while(10 >= a) {
+//           console.log(a**3);
+//           a--;
+//         }
+// 328. What is the output for the below code?
+//         var a = 1;
+//         while(11 > a) {
+//           console.log(a**3);
+//           a++;
+//         }
+
+    </script>
+</body>
+</html>
